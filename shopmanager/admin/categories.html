@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catégories et tags | ShopManager</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script><script src="../theme.js"></script></head>
+<body class="bg-fond font-sans text-prune">
+<header class="bg-white border-b-4 border-rose"><nav class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3 p-4"><a href="#" class="text-2xl font-extrabold text-framboise">🌸 ShopManager</a><div class="flex gap-2 font-semibold"><a href="produits.html" class="rounded-full px-4 py-2 hover:bg-rose">Produits</a><a href="categories.html" class="rounded-full px-4 py-2 hover:bg-rose">Catégories et tags</a><a href="../index.html" class="rounded-full px-4 py-2 hover:bg-rose">Voir la boutique</a></div></nav></header>
+<main class="max-w-5xl mx-auto p-4 py-8">
+<h1 class="mb-5 text-3xl font-extrabold">Catégories et tags</h1><div class="grid gap-5 md:grid-cols-2"><section class="rounded-3xl border border-rose bg-white p-5"><h2 class="text-xl font-extrabold">Catégories</h2>
+<form method="post" action="categories.php" class="my-4 flex gap-2"><input name="name" required minlength="2" maxlength="50" placeholder="Nom" aria-label="Nom" class="w-full rounded-xl border-2 border-rose bg-white px-4 py-2 outline-none focus:border-framboise"><button class="rounded-full bg-framboise px-5 py-2 font-extrabold text-white hover:bg-prune">Ajouter</button></form>
+<form method="post" action="categories.php"><div class="flex justify-between items-center rounded-2xl bg-peche p-3"><span>Accessoires</span><span><a href="?edit=1" class="rounded-full bg-menthe px-3 py-1">Modifier</a> <button name="delete" value="1" onclick="return confirm('Supprimer ?')" class="rounded-full bg-peche px-3 py-1">Supprimer</button></span></div></form></section><section class="rounded-3xl border border-rose bg-white p-5"><h2 class="text-xl font-extrabold">Tags</h2>
+<form method="post" action="tags.php" class="my-4 flex gap-2"><input name="name" required minlength="2" maxlength="50" placeholder="Nom" aria-label="Nom" class="w-full rounded-xl border-2 border-rose bg-white px-4 py-2 outline-none focus:border-framboise"><button class="rounded-full bg-framboise px-5 py-2 font-extrabold text-white hover:bg-prune">Ajouter</button></form>
+<form method="post" action="tags.php"><div class="flex justify-between items-center rounded-2xl bg-lavande p-3"><span>Tendance</span><span><a href="?edit=1" class="rounded-full bg-menthe px-3 py-1">Modifier</a> <button name="delete" value="1" onclick="return confirm('Supprimer ?')" class="rounded-full bg-peche px-3 py-1">Supprimer</button></span></div></form></section></div>
+</main></body></html>

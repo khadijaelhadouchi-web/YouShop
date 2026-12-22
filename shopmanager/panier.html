@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panier | ShopManager</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script><script src="theme.js"></script></head>
+<body class="bg-fond font-sans text-prune">
+<header class="bg-white border-b-4 border-rose"><nav class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3 p-4"><a href="#" class="text-2xl font-extrabold text-framboise">🌸 ShopManager</a><div class="flex gap-2 font-semibold"><a href="index.html" class="rounded-full px-4 py-2 hover:bg-rose">Catalogue</a><a href="panier.html" class="rounded-full px-4 py-2 hover:bg-rose">Panier (3) 🛒</a></div></nav></header>
+<main class="max-w-5xl mx-auto p-4 py-8">
+<h1 class="mb-5 text-3xl font-extrabold">Votre panier</h1>
+<div class="space-y-3"><div class="rounded-3xl border border-rose bg-white p-5 flex flex-wrap items-center justify-between gap-3"><span class="font-extrabold">👜 Sac mini<small class="block font-normal">199 DH</small></span>
+<form method="post" action="panier.php" class="flex gap-2"><input type="hidden" name="product_id" value="1"><input type="number" name="quantity" value="1" min="1" aria-label="Quantité" class="w-full rounded-xl border-2 border-rose bg-white px-4 py-2 outline-none focus:border-framboise !w-20"><button name="action" value="update" class="rounded-full bg-menthe px-4 font-semibold">Modifier</button><button name="action" value="remove" class="rounded-full bg-peche px-4 font-semibold">Supprimer</button></form>
+<strong>199 DH</strong></div>
+<div class="rounded-3xl border border-rose bg-white p-5 flex flex-wrap items-center justify-between gap-3"><span class="font-extrabold">🕯️ Bougie vanille<small class="block font-normal">89 DH</small></span>
+<form method="post" action="panier.php" class="flex gap-2"><input type="hidden" name="product_id" value="2"><input type="number" name="quantity" value="2" min="1" aria-label="Quantité" class="w-full rounded-xl border-2 border-rose bg-white px-4 py-2 outline-none focus:border-framboise !w-20"><button name="action" value="update" class="rounded-full bg-menthe px-4 font-semibold">Modifier</button><button name="action" value="remove" class="rounded-full bg-peche px-4 font-semibold">Supprimer</button></form>
+<strong>178 DH</strong></div>
+</div>
+<div class="mt-5 rounded-3xl bg-rose p-6"><p>3 articles</p><p class="text-3xl font-extrabold">Total : 377 DH</p>
+<form method="post" action="panier.php" class="mt-3"><button name="action" value="clear" class="rounded-full bg-framboise px-5 py-2 font-extrabold text-white hover:bg-prune">Vider le panier</button></form></div>
+</main></body></html>

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Détail | ShopManager</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script><script src="theme.js"></script></head>
+<body class="bg-fond font-sans text-prune">
+<header class="bg-white border-b-4 border-rose"><nav class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3 p-4"><a href="#" class="text-2xl font-extrabold text-framboise">🌸 ShopManager</a><div class="flex gap-2 font-semibold"><a href="index.html" class="rounded-full px-4 py-2 hover:bg-rose">Catalogue</a><a href="panier.html" class="rounded-full px-4 py-2 hover:bg-rose">Panier (3) 🛒</a></div></nav></header>
+<main class="max-w-5xl mx-auto p-4 py-8">
+<a href="index.html" class="font-semibold text-framboise">Retour au catalogue</a>
+<div class="rounded-3xl border border-rose bg-white p-5 mt-4 grid gap-6 md:grid-cols-2">
+  <div class="grid min-h-72 place-items-center rounded-2xl bg-rose text-9xl">👜</div>
+  <div class="space-y-4"><p class="font-semibold text-framboise">Accessoires</p><h1 class="text-3xl font-extrabold">Sac mini</h1><p class="text-2xl font-extrabold">199 DH</p>
+  <p>Un petit sac léger avec bandoulière réglable, assez grand pour le téléphone et les clés.</p><span class="inline-block rounded-full bg-lavande px-3 py-1 text-sm">Tendance</span>
+  <form method="post" action="panier.php" class="flex gap-3"><input type="hidden" name="product_id" value="1"><input type="number" name="quantity" value="1" min="1" required aria-label="Quantité" class="w-full rounded-xl border-2 border-rose bg-white px-4 py-2 outline-none focus:border-framboise !w-24"><button class="rounded-full bg-framboise px-5 py-2 font-extrabold text-white hover:bg-prune">Ajouter au panier</button></form></div>
+</div>
+</main></body></html>
